@@ -1,0 +1,6 @@
+cut 
+cat 
+carrot
+clot
+colt
+cot
